@@ -1,0 +1,14 @@
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\bin\Debug\net10.0\Module06homework.exe
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\bin\Debug\net10.0\Module06homework.deps.json
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\bin\Debug\net10.0\Module06homework.runtimeconfig.json
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\bin\Debug\net10.0\Module06homework.dll
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\bin\Debug\net10.0\Module06homework.pdb
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.AssemblyInfoInputs.cache
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.AssemblyInfo.cs
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.csproj.CoreCompileInputs.cache
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.dll
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\refint\Module06homework.dll
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.pdb
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\Module06homework.genruntimeconfig.cache
+C:\Users\Damir\Desktop\шаблоны задания\Module06homework\obj\Debug\net10.0\ref\Module06homework.dll
